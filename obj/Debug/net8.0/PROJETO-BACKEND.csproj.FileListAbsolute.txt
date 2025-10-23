@@ -1,0 +1,14 @@
+C:\Users\roberto\Downloads\Projeto-Backend\obj\Debug\net8.0\PROJETO-BACKEND.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\roberto\Downloads\Projeto-Backend\obj\Debug\net8.0\PROJETO-BACKEND.AssemblyInfoInputs.cache
+C:\Users\roberto\Downloads\Projeto-Backend\obj\Debug\net8.0\PROJETO-BACKEND.AssemblyInfo.cs
+C:\Users\roberto\Downloads\Projeto-Backend\obj\Debug\net8.0\PROJETO-BACKEND.csproj.CoreCompileInputs.cache
+C:\Users\roberto\Downloads\Projeto-Backend\bin\Debug\net8.0\PROJETO-BACKEND.exe
+C:\Users\roberto\Downloads\Projeto-Backend\bin\Debug\net8.0\PROJETO-BACKEND.deps.json
+C:\Users\roberto\Downloads\Projeto-Backend\bin\Debug\net8.0\PROJETO-BACKEND.runtimeconfig.json
+C:\Users\roberto\Downloads\Projeto-Backend\bin\Debug\net8.0\PROJETO-BACKEND.dll
+C:\Users\roberto\Downloads\Projeto-Backend\bin\Debug\net8.0\PROJETO-BACKEND.pdb
+C:\Users\roberto\Downloads\Projeto-Backend\obj\Debug\net8.0\PROJETO-BACKEND.dll
+C:\Users\roberto\Downloads\Projeto-Backend\obj\Debug\net8.0\refint\PROJETO-BACKEND.dll
+C:\Users\roberto\Downloads\Projeto-Backend\obj\Debug\net8.0\PROJETO-BACKEND.pdb
+C:\Users\roberto\Downloads\Projeto-Backend\obj\Debug\net8.0\PROJETO-BACKEND.genruntimeconfig.cache
+C:\Users\roberto\Downloads\Projeto-Backend\obj\Debug\net8.0\ref\PROJETO-BACKEND.dll
